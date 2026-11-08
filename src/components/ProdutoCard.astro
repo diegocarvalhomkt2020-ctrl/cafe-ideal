@@ -11,11 +11,6 @@ const schema = nota && {
   name: nome,
   image: imagem ? new URL(imagem, Astro.site).toString() : undefined,
   description: contra || paraQuem,
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: nota,
-    reviewCount: avaliacoes,
-  },
   offers: {
     "@type": "AggregateOffer",
     priceCurrency: "BRL",
@@ -32,7 +27,7 @@ const schema = nota && {
 
   <p class="prova-social">
     {nota
-      ? `★ ${nota} (${avaliacoes} avaliações)`
+      ? `★ ${nota} (${avaliacoes} avaliações na Amazon)`
       : "Ainda sem avaliações suficientes"}
   </p>
 
