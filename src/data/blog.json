@@ -112,7 +112,7 @@
         },
         {
           "tipo": "paragrafo",
-          "texto": "Descalcificante é um ácido, então depois do ciclo é preciso passar água limpa várias vezes até não sobrar resíduo no circuito. Uma compradora que usou o produto que destacamos abaixo contou que a água saiu leitosa no primeiro enxágue, levemente turva no segundo e só transparente no terceiro. Se o seu manual indicar um número de enxágues, siga o do manual, e na dúvida faça mais um."
+          "texto": "Descalcificante é um ácido, então depois do ciclo é preciso passar água limpa várias vezes até não sobrar resíduo no circuito. Podem ser necessários dois ou três enxágues até a água sair transparente. Se o seu manual indicar um número de enxágues, siga o do manual, e na dúvida faça mais um."
         },
         {
           "tipo": "subtitulo",
@@ -139,10 +139,9 @@
         "nota": 4.6,
         "avaliacoes": 2734,
         "pros": [
-          "Indicado pra máquina de café expresso com ou sem cápsula, e o título cita marcas como Nespresso, Três Corações, Oster, Saeco e Philips",
-          "Um comprador regular conta que cumpre a função a um custo mais acessível que o produto indicado pelo fabricante da máquina"
+          "Indicado pra máquina de café expresso com ou sem cápsula, e o título cita marcas como Nespresso, Três Corações, Oster, Saeco e Philips"
         ],
-        "contra": "Vem 1 sachê de 22 g, que serve pra um ciclo de descalcificação, então o preço é por uso pontual. É um ácido e exige enxágue completo depois: uma compradora precisou de 3 enxágues até a água sair transparente. Não é a solução pra cafeteira elétrica de filtro comum sem conferir o manual antes.",
+        "contra": "Vem 1 sachê de 22 g, que serve pra um ciclo de descalcificação, então o uso é pontual. É um ácido e exige enxágue completo depois, até a água sair transparente. Não é a solução pra cafeteira elétrica de filtro comum sem conferir o manual antes.",
         "paraQuem": "Pra máquina de café expresso ou de cápsula. Pra cafeteira de filtro, confira antes o que o manual do seu modelo indica.",
         "linkAmazon": "https://www.amazon.com.br/dp/B083SSL3PD?tag=dicasinteli05-20"
       },
@@ -153,7 +152,7 @@
         },
         {
           "pergunta": "Descalcificar a cafeteira muda o gosto do café?",
-          "resposta": "Pode melhorar. Com menos calcário, a água passa melhor pelo circuito e a extração fica mais regular. Um comprador do produto que destacamos relatou até uma espuma melhor no café depois do processo. Isso é o relato de um usuário, não uma garantia."
+          "resposta": "Pode melhorar. Com menos calcário, a água passa melhor pelo circuito e a extração fica mais regular. Não é garantia."
         },
         {
           "pergunta": "Com que frequência descalcificar?",
@@ -427,7 +426,7 @@
           "Tampa com anel de silicone pra vedar, segundo a descrição do produto",
           "Vem em vários tamanhos, de 200 ml a 2 litros, o que ajuda a escolher o pote conforme o pacote de café"
         ],
-        "contra": "É um pote multiuso, não feito só pra café, e o vidro transparente deixa passar luz, então precisa ficar dentro do armário. Um comprador achou o vidro fino, e vidro pode quebrar com queda.",
+        "contra": "É um pote multiuso, não feito só pra café, e o vidro transparente deixa passar luz, então precisa ficar dentro do armário. O vidro pode quebrar com queda.",
         "paraQuem": "Pra quem guarda o café dentro do armário e quer um pote barato que feche bem. Confira o tamanho, porque o de 600 ml pode ser pequeno pra um pacote grande.",
         "linkAmazon": "https://www.amazon.com.br/dp/B083M98XHB?tag=dicasinteli05-20"
       },
@@ -911,7 +910,7 @@
     },
     {
       "slug": "como-fazer-cappuccino-em-casa-sem-maquina",
-      "titulo": "Como fazer cappuccino em casa sem máquina de expresso",
+      "titulo": "Cappuccino sem máquina de expresso: como fazer",
       "resumo": "Como bater espuma de leite sem máquina cara e montar um cappuccino em casa com o café que você já faz todo dia.",
       "imagem": "/images/blog/como-fazer-cappuccino-em-casa-sem-maquina.jpg",
       "dataPublicacao": "2026-10-20",
