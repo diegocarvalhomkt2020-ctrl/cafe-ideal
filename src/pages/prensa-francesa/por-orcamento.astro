@@ -4,12 +4,12 @@ import ProdutoCard from '../../components/ProdutoCard.astro';
 import dados from '../../data/produtos-prensa-francesa.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'prensa-francesa');
-const produtos = [...categoria.produtos].sort((a, b) => a.precoMin - b.precoMin);
+const produtos = [...categoria.produtos].sort((a, b) => a.ordem - b.ordem);
 
 const faixas = [
-  { titulo: "Até R$50", min: 0, max: 50 },
-  { titulo: "R$50 a R$200", min: 50, max: 200 },
-  { titulo: "Acima de R$200", min: 200, max: Infinity },
+  { titulo: "Para gastar menos", nivel: 1 },
+  { titulo: "Meio-termo", nivel: 2 },
+  { titulo: "Para investir mais", nivel: 3 },
 ];
 
 const breadcrumbSchema = {
@@ -24,29 +24,26 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Prensa francesa por orçamento"
-  description="As mesmas prensas francesas separadas por faixa de preço, da mais barata à mais premium, e o que muda de verdade entre uma faixa e outra."
+  description="As mesmas prensas francesas separadas por quanto você quer gastar, da mais simples à mais premium, e o que muda de verdade entre um grupo e outro."
 >
   <p><a href="/prensa-francesa/">← Prensa francesa</a></p>
   <h1>Prensa francesa por orçamento</h1>
-  <p>Os mesmos produtos do guia principal, separados por faixa de preço.</p>
+  <p>Os mesmos produtos do guia principal, separados por quanto você quer gastar.</p>
 
   <section class="raciocinio">
     <h2>O que muda de verdade entre as faixas</h2>
     <p>
-      Até R$50, as duas Mimo Style (350ml e 600ml) são disparadas as mais
-      vendidas, mas as duas compartilham o mesmo trade-off: nota mais
-      baixa que as opções Bialetti, e o vidro de marca popular costuma ser
-      menos resistente a choque térmico que o de marca premium. Na faixa
-      de R$50 a R$200 está a Bialetti Smart, um meio-termo, mais cara que
-      a Mimo Style mas com menos avaliações que a linha Preziosa da
-      própria Bialetti. Acima de R$200, a Preziosa é a mais cara da lista,
-      mais de 10x o preço da Mimo Style, e só compensa se durabilidade e
-      marca de referência forem prioridade real.
+      No grupo pra gastar menos, as duas Mimo Style (350ml e 600ml)
+      compartilham o mesmo trade-off: o vidro de marca popular costuma ser
+      menos resistente a choque térmico que o de marca premium. No
+      meio-termo está a Bialetti Smart. No grupo pra investir mais fica a
+      Preziosa, que só compensa se durabilidade e marca de referência forem
+      prioridade real.
     </p>
   </section>
 
   {faixas.map((faixa) => {
-    const produtosFaixa = produtos.filter((p) => p.precoMin >= faixa.min && p.precoMin < faixa.max);
+    const produtosFaixa = produtos.filter((p) => p.nivel === faixa.nivel);
     return produtosFaixa.length > 0 && (
       <section class="faixa">
         <h2>{faixa.titulo}</h2>

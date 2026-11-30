@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos-copo-termico.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'copo-termico');
-const top3 = [...categoria.produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...categoria.produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,16 +17,15 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3: copo térmico"
-  description="Os 3 copos térmicos mais avaliados lado a lado: preço, nota, maior ponto forte e o que vale saber antes de comprar."
+  description="Três copos térmicos lado a lado: maior ponto forte e o que vale saber antes de comprar."
 >
   <p><a href="/copo-termico/">← Copo térmico</a></p>
   <h1>Comparativo Top 3: copo térmico</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    Os 3 copos com mais avaliações entre os que pesquisamos, lado a
-    lado: preço, nota, maior ponto forte e o que vale saber antes de
-    comprar.
+    Três copos entre os que pesquisamos, lado a lado: maior ponto forte e o
+    que vale saber antes de comprar.
   </p>
 
   <div class="tabela-wrap">
@@ -41,14 +40,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td>{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td>★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -73,14 +64,11 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual dos 3 vence pra qual perfil</h2>
     <p>
-      O WOLFF é o mais avaliado, mas é o segundo mais caro sendo o modelo
-      intermediário, a diferença dele pro mais barato é sobretudo
-      confiança de marca, não recurso extra. O copo genérico é o mais
-      barato e o segundo mais avaliado, mas sem marca conhecida por trás,
-      menos histórico de acabamento e durabilidade a longo prazo. Já a
-      xícara espresso tem a nota mais alta das três, mas é de 160ml,
-      xícara de mesa, não copo de viagem pra quem quer levar café grande
-      pra rua.
+      No WOLFF, a diferença pro mais simples é sobretudo confiança de marca,
+      não recurso extra. O copo genérico é o mais simples, mas sem marca
+      conhecida por trás, com menos histórico de acabamento e durabilidade a
+      longo prazo. Já a xícara espresso é de 160ml, xícara de mesa, não copo
+      de viagem pra quem quer levar café grande pra rua.
     </p>
   </section>
 

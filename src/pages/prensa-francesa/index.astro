@@ -42,18 +42,18 @@ const faqSchema = {
 ---
 <Layout
   title="Prensa francesa para café: qual escolher"
-  description="Prensas francesas pesquisadas na Amazon, com preço, nota e o ponto fraco de cada uma, comparando marca popular e marca premium, pra escolher sem chute."
+  description="Prensas francesas pesquisadas na Amazon, com o ponto fraco de cada uma, comparando marca popular e marca premium, pra escolher sem chute."
   image="/images/produtos/bialetti-french-press-preziosa-350ml.png"
 >
   <p><a href="/">← Início</a></p>
   <h1>Prensa francesa para café: qual escolher</h1>
-  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon, com preço, nota e avaliações reais.</p>
+  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon. Preço e disponibilidade você confere no anúncio.</p>
 
   <p>
     Prensa francesa errada é vidro fino que trinca no primeiro choque
     térmico ou êmbolo que não filtra direito, deixando borra em excesso na
-    xícara. Nessa lista comparamos marca popular (mais barata, nota menor)
-    e marca premium (mais cara, nota maior).
+    xícara. Nessa lista comparamos marca popular, mais simples, e marca
+    premium.
   </p>
 
   <section class="como-escolhemos">
@@ -72,7 +72,6 @@ const faqSchema = {
         <thead>
           <tr>
             <th>Produto</th>
-            <th>Preço</th>
             <th>Selo</th>
             <th></th>
           </tr>
@@ -81,7 +80,6 @@ const faqSchema = {
           {produtos.map((produto) => (
             <tr>
               <td data-label="Produto">{produto.nome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
@@ -96,13 +94,10 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      A Mimo Style (~R$24-27) tem o maior volume de avaliações de todas as
-      opções pesquisadas neste site (mais de 10 mil), então não é uma
-      "aposta arriscada". É só uma nota um pouco menor (4,4) que a Bialetti
-      (4,7-4,8). Se orçamento for a prioridade, ela resolve bem. A Bialetti
-      Preziosa (~R$251-325) só compensa a diferença de mais de 10x no preço
-      se durabilidade a longo prazo e marca de referência pesarem muito na
-      decisão.
+      A Mimo Style é uma opção popular e resolve bem se o orçamento for a
+      prioridade, desde que você evite choque térmico no vidro. A Bialetti
+      Preziosa só compensa o investimento bem maior se durabilidade a longo
+      prazo e marca de referência pesarem muito na decisão.
     </p>
   </section>
 
@@ -166,9 +161,8 @@ const faqSchema = {
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
     th:nth-child(1), td:nth-child(1) { width: 40%; }
-    th:nth-child(2), td:nth-child(2) { width: 22%; }
-    th:nth-child(3), td:nth-child(3) { width: 20%; }
-    th:nth-child(4), td:nth-child(4) { width: 18%; }
+    th:nth-child(2), td:nth-child(2) { width: 30%; }
+    th:nth-child(3), td:nth-child(3) { width: 30%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -215,7 +209,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

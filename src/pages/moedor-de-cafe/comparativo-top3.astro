@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'moedor-de-cafe');
-const top3 = [...categoria.produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...categoria.produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,16 +17,15 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3: moedor de café"
-  description="Os 3 moedores de café mais avaliados entre os que pesquisamos, lado a lado, com preço, nota e o que vale saber antes de decidir qual comprar."
+  description="Três moedores de café entre os que pesquisamos, lado a lado, com o que vale saber antes de decidir qual comprar."
 >
   <p><a href="/moedor-de-cafe/">← Moedor de café elétrico</a></p>
   <h1>Comparativo Top 3: moedor de café</h1>
   <p class="atualizado">Atualizado em agosto de 2026</p>
 
   <p>
-    Os 3 moedores com mais avaliações entre os que pesquisamos, lado a
-    lado: preço, nota, maior ponto forte e o que vale saber antes de
-    comprar.
+    Três moedores entre os que pesquisamos, lado a lado: maior ponto forte e
+    o que vale saber antes de comprar.
   </p>
 
   <div class="tabela-wrap">
@@ -41,14 +40,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td>{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td>★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -73,15 +64,13 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual dos 3 vence pra qual perfil</h2>
     <p>
-      O Hamilton Beach é o mais avaliado e o mais completo, com ajuste de
-      moagem de verdade, mas a tampa acrílica com trava de segurança é
-      difícil de fechar direito segundo vários compradores, e o moedor só
-      liga com a trava certinha, exige um pouco de prática no início. O
-      Cadence é o segundo mais avaliado, mas não pode lavar com água e a
-      moagem não fica fina o bastante pra espresso, funciona bem só pra
-      coador e filtro. Já o Philco é o de melhor custo-benefício e o
-      terceiro mais avaliado, mas não tem ajuste de moagem e a base não
-      desconecta do motor pra lavar.
+      O Hamilton Beach é o mais completo, com ajuste de moagem de verdade,
+      mas a tampa acrílica com trava de segurança pode ser difícil de fechar
+      direito, e o moedor só liga com a trava certinha, exige um pouco de
+      prática no início. O Cadence não pode ser lavado com água e a moagem
+      pode não ficar fina o bastante pra espresso, funciona melhor pra
+      coador e filtro. Já o Philco é mais simples, sem ajuste de moagem, e a
+      base não desconecta do motor pra lavar.
     </p>
   </section>
 

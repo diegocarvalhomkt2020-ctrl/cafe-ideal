@@ -8,13 +8,12 @@
       "produtos": [
         {
           "id": "CI-BALANCA-01",
+          "nivel": 1,
+          "ordem": 1,
+          "top3": 3,
           "nome": "Biscuitt Balança Digital Barista Collection, até 3kg",
           "imagem": "/images/produtos/biscuitt-balanca-cafe-3kg.jpg",
           "selo": "Mais barata",
-          "precoMin": 90,
-          "precoMax": 155,
-          "nota": 4.8,
-          "avaliacoes": 150,
           "pros": [
             "Capacidade de até 3 kg, precisão de 0,1 g",
             "Mede em gramas, onças, libras e mililitros",
@@ -26,55 +25,50 @@
         },
         {
           "id": "CI-BALANCA-02",
+          "nivel": 1,
+          "ordem": 2,
+          "top3": 1,
           "nome": "Ultrean Balança de Precisão para Café, com temporizador",
           "imagem": "/images/produtos/ultrean-balanca-cafe-temporizador.jpg",
-          "selo": "Mais avaliada",
-          "precoMin": 123,
-          "precoMax": 129,
-          "nota": 4.6,
-          "avaliacoes": 21082,
+          "selo": "Com temporizador",
           "pros": [
-            "De longe a mais avaliada da lista, mais de 21 mil avaliações",
             "6 unidades de medida e 2 modos de temporizador (manual e automático)",
             "Bateria recarregável por USB-C, cerca de 200 usos por carga segundo o fabricante"
           ],
-          "contra": "Uma avaliação relata que, depois de alguns meses de uso, a bateria dura menos e a leitura varia alguns miligramas ao pesar a mesma coisa duas vezes.",
-          "paraQuem": "Pra quem quer o modelo mais testado e não se importa de recarregar de vez em quando",
+          "contra": "Com o tempo, a bateria pode durar menos e a leitura pode variar alguns miligramas ao pesar a mesma coisa duas vezes.",
+          "paraQuem": "Pra quem quer temporizador e não se importa de recarregar de vez em quando",
           "linkAmazon": "https://www.amazon.com.br/dp/B0F1TDPJSG?tag=dicasinteli05-20"
         },
         {
           "id": "CI-BALANCA-03",
+          "nivel": 1,
+          "ordem": 3,
           "nome": "CADINA Balança de Café Barista com Temporizador",
           "imagem": "/images/produtos/cadina-balanca-cafe-barista.jpg",
-          "selo": "Nota mais alta",
-          "precoMin": 137,
-          "precoMax": 160,
-          "nota": 5.0,
-          "avaliacoes": 36,
+          "selo": "Compacta",
           "pros": [
-            "Nota máxima entre as 4, sensor de pressão liga a balança sozinha ao pôr o objeto em cima",
+            "Sensor de pressão liga a balança sozinha ao pôr o objeto em cima",
             "Temporizador manual e automático, precisão de 0,1 g",
             "Compacta: 14 x 12 x 2 cm, 317 g"
           ],
-          "contra": "Capacidade máxima menor que as outras (até 2.000 g, contra 3.000 g da Biscuitt e da Ultrean) e só 36 avaliações, pouco histórico pra confirmar durabilidade.",
+          "contra": "Capacidade máxima menor que a da Biscuitt e a da Ultrean (até 2.000 g, contra 3.000 g), e vale conferir a garantia.",
           "paraQuem": "Pra quem prepara pouco café de cada vez e quer o modelo mais compacto",
           "linkAmazon": "https://www.amazon.com.br/dp/B0FYCKC7V3?tag=dicasinteli05-20"
         },
         {
           "id": "CI-BALANCA-04",
+          "nivel": 2,
+          "ordem": 4,
+          "top3": 2,
           "nome": "HARIO Balança e Cronômetro Digital",
           "imagem": "/images/produtos/hario-balanca-cronometro.jpg",
           "selo": "Marca de referência",
-          "precoMin": 371,
-          "precoMax": 469,
-          "nota": 4.5,
-          "avaliacoes": 2977,
           "pros": [
             "Marca japonesa de referência em café especial, bem conhecida por quem já usa V60 ou Chemex",
             "Pesa e cronometra ao mesmo tempo, com função tara e desligamento automático em 5 min",
             "Precisão varia por faixa de peso (0,1 g até 200 g, 1 g acima de 500 g)"
           ],
-          "contra": "É a mais cara da lista, mais de 3 vezes o preço da Biscuitt. Avaliações reais relatam durar menos que o esperado e pelo menos um comprador recebeu o produto com defeito.",
+          "contra": "É um investimento bem maior que o das outras. Teste assim que receber e confira a garantia, porque pode vir com defeito ou durar menos que o esperado.",
           "paraQuem": "Pra quem já investiu em outros equipamentos de café especial e quer a mesma marca",
           "linkAmazon": "https://www.amazon.com.br/dp/B009GPJMOU?tag=dicasinteli05-20"
         }

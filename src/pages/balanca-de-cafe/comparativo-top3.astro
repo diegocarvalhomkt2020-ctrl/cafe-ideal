@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos-balanca.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'balanca-de-cafe');
-const top3 = [...categoria.produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...categoria.produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,7 +17,7 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3: balança de café"
-  description="As 3 balanças de café mais avaliadas lado a lado: preço em faixa, nota, maior ponto forte e o ponto fraco de cada uma antes de você comprar."
+  description="Três balanças de café lado a lado: maior ponto forte e o ponto fraco de cada uma antes de você comprar."
   image="/images/produtos/ultrean-balanca-cafe-temporizador.jpg"
 >
   <p><a href="/balanca-de-cafe/">← Balança de café</a></p>
@@ -25,9 +25,8 @@ const breadcrumbSchema = {
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    As 3 balanças com mais avaliações entre as que pesquisamos, lado a
-    lado: preço, nota, maior ponto forte e o que vale saber antes de
-    comprar.
+    Três balanças entre as que pesquisamos, lado a lado: maior ponto forte e
+    o que vale saber antes de comprar.
   </p>
 
   <div class="tabela-wrap">
@@ -42,14 +41,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td>{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td>★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -74,11 +65,10 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual das 3 vence pra qual perfil</h2>
     <p>
-      A Ultrean é de longe a mais avaliada (21 mil avaliações) e já vem
-      com temporizador, mas uma avaliação relata que a bateria dura menos
-      depois de uns meses. A HARIO é a mais cara, mais de 3x o preço da
-      Biscuitt, mas é a marca de referência em café especial. A Biscuitt
-      é a opção mais barata, só que sem temporizador, então só pesa.
+      A Ultrean já vem com temporizador, mas a bateria pode durar menos
+      depois de uns meses. A HARIO é um investimento bem maior, mas é a
+      marca de referência em café especial. A Biscuitt é a opção mais
+      simples, sem temporizador, então só pesa.
     </p>
   </section>
 

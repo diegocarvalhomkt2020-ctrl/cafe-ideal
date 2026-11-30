@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos-prensa-francesa.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'prensa-francesa');
-const top3 = [...categoria.produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...categoria.produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,16 +17,15 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3: prensa francesa"
-  description="As 3 prensas francesas mais avaliadas lado a lado: preço, nota, maior ponto forte e o que vale saber antes de comprar."
+  description="Três prensas francesas lado a lado: maior ponto forte e o que vale saber antes de comprar."
 >
   <p><a href="/prensa-francesa/">← Prensa francesa</a></p>
   <h1>Comparativo Top 3: prensa francesa</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    As 3 prensas com mais avaliações entre as que pesquisamos, lado a
-    lado: preço, nota, maior ponto forte e o que vale saber antes de
-    comprar.
+    Três prensas entre as que pesquisamos, lado a lado: maior ponto forte e
+    o que vale saber antes de comprar.
   </p>
 
   <div class="tabela-wrap">
@@ -41,14 +40,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td>{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td>★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -73,13 +64,10 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual das 3 vence pra qual perfil</h2>
     <p>
-      As duas Mimo Style são disparadas as mais vendidas, com 10.100
-      avaliações cada, mas têm nota mais baixa que as opções Bialetti, e
-      o vidro de marca popular costuma ser menos resistente a choque
-      térmico que o de marca premium. A Preziosa da Bialetti é a terceira
-      mais avaliada e a mais premium, mas é a mais cara da lista, mais de
-      10x o preço da Mimo Style, só compensa se durabilidade e marca de
-      referência forem prioridade real pro seu uso.
+      Nas duas Mimo Style, de marca popular, o vidro costuma ser menos
+      resistente a choque térmico que o de marca premium. A Preziosa da
+      Bialetti é a mais premium, e só compensa o investimento bem maior se
+      durabilidade e marca de referência forem prioridade real pro seu uso.
     </p>
   </section>
 

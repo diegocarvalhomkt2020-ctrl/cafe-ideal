@@ -26,7 +26,7 @@ const faq = [
   },
   {
     pergunta: "Moedor barato aguenta uso diário?",
-    resposta: "Os de marca conhecida (Cadence, Oster, Philco) têm milhares de avaliações confirmando uso prolongado. Já o mais barato da lista tem só 25 avaliações e um relato real de superaquecimento no primeiro uso. Funciona, mas é mais arriscado pra quem mói café todo dia.",
+    resposta: "Os de marca conhecida (Cadence, Oster, Philco) têm mais histórico no mercado. O genérico pede mais atenção: acompanhe o primeiro uso, porque pode superaquecer. Funciona, mas é mais arriscado pra quem mói café todo dia.",
   },
 ];
 
@@ -42,12 +42,12 @@ const faqSchema = {
 ---
 <Layout
   title="Moedor de café elétrico: qual escolher"
-  description="Moedores de café elétricos pesquisados e comparados na Amazon, do mais barato ao ajustável, com preço, nota e o ponto fraco de cada um."
+  description="Moedores de café elétricos pesquisados e comparados na Amazon, do mais simples ao ajustável, com o ponto fraco de cada um."
   image="/images/produtos/cadence-di-grano-moedor-cafe.png"
 >
   <p><a href="/">← Início</a></p>
   <h1>Moedor de café elétrico: qual escolher</h1>
-  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon (lista de mais vendidos), com preço, nota e avaliações reais. Fotos ainda em produção.</p>
+  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon. Preço e disponibilidade você confere no anúncio. Fotos ainda em produção.</p>
 
   <p>
     Café moído na hora rende mais sabor do que pó de pacote, mas moedor
@@ -60,8 +60,8 @@ const faqSchema = {
     <h2>Como escolhemos</h2>
     <p>
       Nenhum moedor entra nessa lista sem um ponto fraco declarado (bloco
-      "Vale saber" em cada card), pesquisado em avaliação de comprador,
-      nunca inventado. Preço sempre em faixa, nunca fixo.
+      "Vale saber" em cada card), nunca inventado. Não mostramos preço aqui:
+      ele muda toda hora, e o valor certo é o do anúncio.
     </p>
   </section>
 
@@ -72,7 +72,6 @@ const faqSchema = {
         <thead>
           <tr>
             <th scope="col">Produto</th>
-            <th scope="col">Preço</th>
             <th scope="col">Selo</th>
             <th scope="col"><span class="sr-only">Ação</span></th>
           </tr>
@@ -81,7 +80,6 @@ const faqSchema = {
           {produtos.map((produto) => (
             <tr>
               <td data-label="Produto">{produto.nome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
@@ -96,13 +94,12 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      A diferença entre o mais barato (~R$40) e o mais completo (~R$315) não
-      é sobre "moer café", todos moem. É sobre controle e durabilidade: o
-      ajustável (Hamilton Beach) dá níveis reais de moagem e câmara
-      removível pra lavar, o que importa pra quem usa prensa francesa ou
-      espresso. Pra café coado do dia a dia, qualquer um dos moedores de
-      lâmina já resolve. O barato só é mais arriscado em uso muito
-      frequente.
+      A diferença entre o mais simples e o mais completo não é sobre "moer
+      café", todos moem. É sobre controle: o ajustável (Hamilton Beach) dá
+      níveis reais de moagem e câmara removível pra lavar, o que importa pra
+      quem usa prensa francesa ou espresso. Pra café coado do dia a dia,
+      qualquer um dos moedores de lâmina já resolve. O genérico só é mais
+      arriscado em uso muito frequente.
     </p>
   </section>
 
@@ -164,9 +161,8 @@ const faqSchema = {
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
     th:nth-child(1), td:nth-child(1) { width: 40%; }
-    th:nth-child(2), td:nth-child(2) { width: 22%; }
-    th:nth-child(3), td:nth-child(3) { width: 20%; }
-    th:nth-child(4), td:nth-child(4) { width: 18%; }
+    th:nth-child(2), td:nth-child(2) { width: 30%; }
+    th:nth-child(3), td:nth-child(3) { width: 30%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -213,7 +209,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

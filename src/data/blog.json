@@ -139,7 +139,6 @@
         "nota": 4.6,
         "avaliacoes": 2734,
         "pros": [
-          "Nota 4,6 com 2.734 avaliações, 76% delas de 5 estrelas",
           "Indicado pra máquina de café expresso com ou sem cápsula, e o título cita marcas como Nespresso, Três Corações, Oster, Saeco e Philips",
           "Um comprador regular conta que cumpre a função a um custo mais acessível que o produto indicado pelo fabricante da máquina"
         ],
@@ -216,17 +215,16 @@
       ],
       "produtoDestaque": {
         "nome": "CADINA Balança de Café Barista Profissional com Temporizador",
-        "selo": "Escolha da Amazon",
+        "selo": "Compacta",
         "precoMin": 160,
         "precoMax": 160,
         "nota": 5,
         "avaliacoes": 33,
         "pros": [
-          "Nota máxima (5,0) com bom volume de avaliação (33), selo \"Escolha da Amazon\"",
           "Precisão de 0,1g com temporizador automático (começa a contar quando detecta o líquido)",
           "Liga e zera sozinha ao colocar peso acima de 100g, sem precisar apertar botão toda vez"
         ],
-        "contra": "33 avaliações é sólido, mas ainda é bem menos que balança de cozinha genérica multiuso, que tem milhares, por ser uma categoria mais nova e específica. Também é maior que balança comum de bolso, pensada pra ficar fixa na bancada.",
+        "contra": "É de uma categoria mais nova e específica que a balança de cozinha multiuso. Também é maior que balança comum de bolso, pensada pra ficar fixa na bancada.",
         "paraQuem": "Pra quem prepara café coado, prensa francesa ou V60 com frequência e quer consistência real",
         "linkAmazon": "https://www.amazon.com.br/dp/B0FYCKC7V3?tag=dicasinteli05-20"
       },
@@ -299,7 +297,7 @@
         },
         {
           "tipo": "paragrafo",
-          "texto": "Na nossa lista de moedores elétricos, os contras se repetem. O Cadence (R$90 a R$105, nota 4,7) não lava com água e, segundo mais de uma avaliação, a moagem não fica fina o bastante pra espresso. O Philco (R$140 a R$160) é de lâmina simples, sem ajuste de moagem, e a limpeza incomoda. O Hamilton Beach (R$300 a R$330) tem moagem ajustável e câmara removível pra lavar, mas a tampa com trava é apontada como difícil de fechar. Não pesquisamos moedor manual, então aqui não comparamos modelos nem preços de manual."
+          "texto": "Na nossa lista de moedores elétricos, vale atenção a cada um. O Cadence não lava com água, e a moagem pode não ficar fina o bastante pra espresso. O Philco é de lâmina simples, sem ajuste de moagem, e a limpeza incomoda. O Hamilton Beach tem moagem ajustável e câmara removível pra lavar, mas a tampa com trava pode ser difícil de fechar. Não pesquisamos moedor manual, então aqui não comparamos modelos manuais."
         },
         {
           "tipo": "subtitulo",
@@ -420,13 +418,12 @@
       ],
       "produtoDestaque": {
         "nome": "Oikos Pote de Vidro 600ml com Tampa de Bambu Hermético",
-        "selo": "Mais de 3.900 avaliações",
+        "selo": "Tampa de bambu",
         "precoMin": 25,
         "precoMax": 25,
         "nota": 4.7,
         "avaliacoes": 3952,
         "pros": [
-          "Nota 4,7 com 3.952 avaliações, 85% delas de 5 estrelas",
           "Tampa com anel de silicone pra vedar, segundo a descrição do produto",
           "Vem em vários tamanhos, de 200 ml a 2 litros, o que ajuda a escolher o pote conforme o pacote de café"
         ],

@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'cafeteira');
-const top3 = [...categoria.produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...categoria.produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,16 +17,15 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3: cafeteira elétrica"
-  description="As 3 cafeteiras elétricas mais avaliadas lado a lado: preço, nota, maior ponto forte e o que vale saber antes de comprar."
+  description="Três cafeteiras elétricas lado a lado: maior ponto forte e o que vale saber antes de comprar."
 >
   <p><a href="/cafeteira/">← Cafeteira elétrica</a></p>
   <h1>Comparativo Top 3: cafeteira elétrica</h1>
   <p class="atualizado">Atualizado em agosto de 2026</p>
 
   <p>
-    As 3 cafeteiras com mais avaliações entre as que pesquisamos, lado a
-    lado: preço, nota, maior ponto forte e o que vale saber antes de
-    comprar.
+    Três cafeteiras entre as que pesquisamos, lado a lado: maior ponto forte
+    e o que vale saber antes de comprar.
   </p>
 
   <div class="tabela-wrap">
@@ -41,14 +40,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td>{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td>★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -73,13 +64,12 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual das 3 vence pra qual perfil</h2>
     <p>
-      A Oster é a mais avaliada das três, mas a própria marca reconhece no
-      manual que a jarra vaza café se você servir rápido ou ela estiver
-      mais da metade cheia. A Electrolux ECM10 é a mais barata e a
-      segunda mais avaliada, só que a jarra de vidro tem vários relatos de
-      rachar ou quebrar com poucos usos. Já a ECM30, com timer, é a mais
-      completa das três, mas tem relatos de parar de esquentar depois de
-      alguns meses de uso e a superfície começar a descascar.
+      Na Oster, a própria marca reconhece no manual que a jarra vaza café se
+      você servir rápido ou ela estiver mais da metade cheia. A Electrolux
+      ECM10 é a mais simples, só que a jarra de vidro pede cuidado, porque
+      pode rachar ou quebrar com pouco uso. Já a ECM30, com timer, é a mais
+      completa das três, mas pode parar de esquentar depois de alguns meses
+      e a superfície descascar.
     </p>
   </section>
 

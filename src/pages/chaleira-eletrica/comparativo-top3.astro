@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos-chaleira.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'chaleira-eletrica');
-const top3 = [...categoria.produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...categoria.produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,16 +17,15 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3: chaleira elétrica"
-  description="As 3 chaleiras elétricas mais avaliadas lado a lado: preço, nota, maior ponto forte e o que vale saber antes de comprar."
+  description="Três chaleiras elétricas lado a lado: maior ponto forte e o que vale saber antes de comprar."
 >
   <p><a href="/chaleira-eletrica/">← Chaleira elétrica</a></p>
   <h1>Comparativo Top 3: chaleira elétrica</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    As 3 chaleiras com mais avaliações entre as que pesquisamos, lado a
-    lado: preço, nota, maior ponto forte e o que vale saber antes de
-    comprar.
+    Três chaleiras entre as que pesquisamos, lado a lado: maior ponto forte
+    e o que vale saber antes de comprar.
   </p>
 
   <div class="tabela-wrap">
@@ -41,14 +40,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td>{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td>★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -73,14 +64,12 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual das 3 vence pra qual perfil</h2>
     <p>
-      A Cadence é a mais avaliada, mas não é bico de ganso, despeja mais
-      rápido e menos controlado, não ideal pra quem faz café coado de
-      precisão. A Cocinare FLOW é a segunda mais avaliada e a mais
-      completa, com controle ±1°C, mas é de longe a mais cara, quase 5x o
-      preço da mais barata, só compensa se controle de temperatura for
-      prioridade real. Já a Bule Jarra é a mais barata e a terceira mais
-      avaliada, mas sem bico de ganso e sem termômetro, só serve pra
-      esquentar água em geral.
+      A Cadence não é bico de ganso, despeja mais rápido e menos controlado,
+      não ideal pra quem faz café coado de precisão. A Cocinare FLOW é a
+      mais completa, com controle de ±1°C, mas é um investimento bem maior,
+      só compensa se controle de temperatura for prioridade real. Já a Bule
+      Jarra é a mais simples, sem bico de ganso e sem termômetro, só serve
+      pra esquentar água em geral.
     </p>
   </section>
 

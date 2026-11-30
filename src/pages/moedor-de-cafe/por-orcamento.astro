@@ -4,12 +4,12 @@ import ProdutoCard from '../../components/ProdutoCard.astro';
 import dados from '../../data/produtos.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'moedor-de-cafe');
-const produtos = [...categoria.produtos].sort((a, b) => a.precoMin - b.precoMin);
+const produtos = [...categoria.produtos].sort((a, b) => a.ordem - b.ordem);
 
 const faixas = [
-  { titulo: "Até R$100", min: 0, max: 100 },
-  { titulo: "R$100 a R$200", min: 100, max: 200 },
-  { titulo: "Acima de R$200", min: 200, max: Infinity },
+  { titulo: "Para gastar menos", nivel: 1 },
+  { titulo: "Meio-termo", nivel: 2 },
+  { titulo: "Para investir mais", nivel: 3 },
 ];
 
 const breadcrumbSchema = {
@@ -24,30 +24,29 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Moedor de café elétrico por orçamento"
-  description="Os mesmos moedores de café elétricos pesquisados na Amazon, separados por faixa de preço, do mais barato ao mais completo, com nota e contra real de cada um."
+  description="Os mesmos moedores de café elétricos pesquisados na Amazon, separados por quanto você quer gastar, com o contra real de cada um."
 >
   <p><a href="/moedor-de-cafe/">← Moedor de café elétrico</a></p>
   <h1>Moedor de café por orçamento</h1>
-  <p>Os mesmos produtos do guia principal, separados por faixa de preço.</p>
+  <p>Os mesmos produtos do guia principal, separados por quanto você quer gastar.</p>
 
   <section class="raciocinio">
     <h2>O que muda de verdade entre as faixas</h2>
     <p>
-      Até R$100 tem dois extremos: o Cadence é bem avaliado, mas não pode
-      lavar com água e a moagem não fica fina o bastante pra espresso,
-      funciona bem só pra coador e filtro; já o modelo mais barato de
-      todos tem relato real de superaquecimento e fumaça no primeiro uso.
-      Na faixa de R$100 a R$200, tanto o Philco (sem ajuste de moagem,
+      No grupo pra gastar menos, o Cadence não pode ser lavado com água e a
+      moagem pode não ficar fina o bastante pra espresso, funciona melhor
+      pra coador e filtro; já o modelo genérico pode superaquecer, acompanhe
+      o primeiro uso. No meio-termo, tanto o Philco (sem ajuste de moagem,
       lâmina simples) quanto a Oster (copo de pó que não sai pra lavar)
-      abrem mão de recursos que só aparecem na faixa seguinte. Acima de
-      R$200, o Hamilton Beach é o mais completo, com ajuste de moagem de
-      verdade, mas a tampa acrílica com trava de segurança é apontada como
-      difícil de fechar direito, e o moedor só liga com ela certinha.
+      abrem mão de recursos que só aparecem no grupo seguinte. No grupo pra
+      investir mais, o Hamilton Beach é o mais completo, com ajuste de
+      moagem de verdade, mas a tampa acrílica com trava de segurança pode
+      ser difícil de fechar direito, e o moedor só liga com ela certinha.
     </p>
   </section>
 
   {faixas.map((faixa) => {
-    const produtosFaixa = produtos.filter((p) => p.precoMin >= faixa.min && p.precoMin < faixa.max);
+    const produtosFaixa = produtos.filter((p) => p.nivel === faixa.nivel);
     return produtosFaixa.length > 0 && (
       <section class="faixa">
         <h2>{faixa.titulo}</h2>

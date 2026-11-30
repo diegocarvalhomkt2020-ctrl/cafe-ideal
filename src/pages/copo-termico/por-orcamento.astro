@@ -4,12 +4,11 @@ import ProdutoCard from '../../components/ProdutoCard.astro';
 import dados from '../../data/produtos-copo-termico.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'copo-termico');
-const produtos = [...categoria.produtos].sort((a, b) => a.precoMin - b.precoMin);
+const produtos = [...categoria.produtos].sort((a, b) => a.ordem - b.ordem);
 
 const faixas = [
-  { titulo: "Até R$40", min: 0, max: 40 },
-  { titulo: "R$40 a R$60", min: 40, max: 60 },
-  { titulo: "Acima de R$60", min: 60, max: Infinity },
+  { titulo: "Para gastar menos", nivel: 1 },
+  { titulo: "Para investir mais", nivel: 2 },
 ];
 
 const breadcrumbSchema = {
@@ -24,27 +23,26 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Copo térmico por orçamento"
-  description="Os mesmos copos e canecas térmicas separados por faixa de preço, do mais barato ao mais avaliado, e o que muda de verdade entre uma faixa e outra."
+  description="Os mesmos copos e canecas térmicas separados por quanto você quer gastar, e o que muda de verdade entre um grupo e outro."
 >
   <p><a href="/copo-termico/">← Copo térmico</a></p>
   <h1>Copo térmico por orçamento</h1>
-  <p>Os mesmos produtos do guia principal, separados por faixa de preço.</p>
+  <p>Os mesmos produtos do guia principal, separados por quanto você quer gastar.</p>
 
   <section class="raciocinio">
     <h2>O que muda de verdade entre as faixas</h2>
     <p>
-      Até R$40 você paga menos, mas é produto genérico, sem marca
+      No grupo pra gastar menos você leva um produto genérico, sem marca
       conhecida por trás, então tem menos histórico de acabamento e
-      durabilidade a longo prazo pra confirmar. Na faixa de R$40 a R$60, o
-      WOLFF é o mais avaliado, mas a diferença dele pro mais barato é
-      sobretudo confiança de marca, não recurso extra de verdade, e a
-      xícara espresso da mesma faixa tem a nota mais alta, só que é de
-      160ml, xícara de mesa, não serve pra quem quer levar café pra rua.
+      durabilidade a longo prazo pra confirmar. No grupo pra investir mais,
+      a diferença do WOLFF pro genérico é sobretudo confiança de marca, não
+      recurso extra de verdade, e a xícara espresso é de 160ml, xícara de
+      mesa, não serve pra quem quer levar café pra rua.
     </p>
   </section>
 
   {faixas.map((faixa) => {
-    const produtosFaixa = produtos.filter((p) => p.precoMin >= faixa.min && p.precoMin < faixa.max);
+    const produtosFaixa = produtos.filter((p) => p.nivel === faixa.nivel);
     return produtosFaixa.length > 0 && (
       <section class="faixa">
         <h2>{faixa.titulo}</h2>

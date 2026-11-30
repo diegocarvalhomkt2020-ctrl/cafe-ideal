@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos-espumador.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'espumador-leite');
-const top3 = [...categoria.produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...categoria.produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,16 +17,15 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3: espumador de leite"
-  description="Os 3 espumadores de leite mais avaliados lado a lado: preço, nota, maior ponto forte e o que vale saber antes de comprar."
+  description="Três espumadores de leite lado a lado: maior ponto forte e o que vale saber antes de comprar."
 >
   <p><a href="/espumador-leite/">← Espumador de leite</a></p>
   <h1>Comparativo Top 3: espumador de leite</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    Os 3 espumadores com mais avaliações entre os que pesquisamos, lado a
-    lado: preço, nota, maior ponto forte e o que vale saber antes de
-    comprar.
+    Três espumadores entre os que pesquisamos, lado a lado: maior ponto
+    forte e o que vale saber antes de comprar.
   </p>
 
   <div class="tabela-wrap">
@@ -41,14 +40,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td>{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td>★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -73,14 +64,11 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual dos 3 vence pra qual perfil</h2>
     <p>
-      A Black+Decker tem o maior volume de avaliações, mas é a nota mais
-      baixa de toda a lista (4,2), vale ler os comentários recentes antes
-      de decidir mesmo com bom volume. A Oster é a segunda mais avaliada e
-      marca conhecida, mas a nota (4,4) não é a mais alta da categoria
-      mesmo com preço parecido ao Black+Decker. Já o Mini Mixer é o mais
-      barato e o terceiro mais avaliado, mas só bate/espuma, não aquece o
-      leite como os modelos de bancada, pra espuma quente precisa
-      esquentar o leite separado antes.
+      Na Black+Decker e na Oster, que são marcas conhecidas, confira
+      capacidade e garantia no anúncio antes de decidir. Já o Mini Mixer é o
+      mais simples, mas só bate e espuma, não aquece o leite como os modelos
+      de bancada: pra espuma quente precisa esquentar o leite separado
+      antes.
     </p>
   </section>
 

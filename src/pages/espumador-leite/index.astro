@@ -26,7 +26,7 @@ const faq = [
   },
   {
     pergunta: "Vale a pena o modelo mais caro entre os de bancada?",
-    resposta: "A diferença de preço entre os 3 modelos de bancada desta lista é pequena (R$280 a R$337). A Cremeira tem a nota mais alta, mas o Oster e o Black+Decker têm mais avaliações acumuladas. Nenhum se destaca tanto a ponto de ser óbvio, então vale comparar o que tiver disponível no momento.",
+    resposta: "Nenhum dos 3 modelos de bancada desta lista se destaca a ponto de ser a escolha óbvia. Compare capacidade, funções e garantia no anúncio, e veja o que está disponível no momento.",
   },
 ];
 
@@ -42,12 +42,12 @@ const faqSchema = {
 ---
 <Layout
   title="Espumador de leite: qual escolher"
-  description="Espumadores de leite pesquisados na Amazon, com preço, nota e o ponto fraco de cada um, comparando modelo de bancada e portátil, pra escolher sem chute."
+  description="Espumadores de leite pesquisados na Amazon, com o ponto fraco de cada um, comparando modelo de bancada e portátil, pra escolher sem chute."
   image="/images/produtos/cremeira-leite-eletrica-127v.png"
 >
   <p><a href="/">← Início</a></p>
   <h1>Espumador de leite: qual escolher</h1>
-  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon, com preço, nota e avaliações reais.</p>
+  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon. Preço e disponibilidade você confere no anúncio.</p>
 
   <p>
     Espumador errado é espuma que desmancha rápido ou aparelho que só bate,
@@ -72,7 +72,6 @@ const faqSchema = {
         <thead>
           <tr>
             <th>Produto</th>
-            <th>Preço</th>
             <th>Selo</th>
             <th></th>
           </tr>
@@ -81,7 +80,6 @@ const faqSchema = {
           {produtos.map((produto) => (
             <tr>
               <td data-label="Produto">{produto.nome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
@@ -96,11 +94,10 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      O salto de R$25 (mini mixer) pra R$280+ (modelos de bancada) é sobre
-      aquecer o leite automaticamente, não sobre qualidade da espuma em si.
-      O mini mixer bem usado espuma bem, só exige o passo extra de
-      esquentar o leite. Entre os 3 modelos de bancada, a diferença de
-      preço é pequena e nenhum se destaca disparado. Compare o que
+      O salto do mini mixer pros modelos de bancada é sobre aquecer o leite
+      automaticamente, não sobre qualidade da espuma em si. O mini mixer bem
+      usado espuma bem, só exige o passo extra de esquentar o leite. Entre
+      os 3 modelos de bancada nenhum se destaca disparado. Compare o que
       estiver disponível na hora da compra.
     </p>
   </section>
@@ -163,9 +160,8 @@ const faqSchema = {
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
     th:nth-child(1), td:nth-child(1) { width: 40%; }
-    th:nth-child(2), td:nth-child(2) { width: 22%; }
-    th:nth-child(3), td:nth-child(3) { width: 20%; }
-    th:nth-child(4), td:nth-child(4) { width: 18%; }
+    th:nth-child(2), td:nth-child(2) { width: 30%; }
+    th:nth-child(3), td:nth-child(3) { width: 30%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -212,7 +208,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

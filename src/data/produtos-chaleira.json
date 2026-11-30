@@ -8,15 +8,13 @@
       "produtos": [
         {
           "id": "CI-CHALEIRA-01",
+          "nivel": 2,
+          "ordem": 3,
+          "top3": 1,
           "nome": "Chaleira Elétrica Cadence Infusion, 1,7L",
           "imagem": "/images/produtos/cadence-infusion-chaleira-eletrica-1-7l.png",
-          "selo": "Mais avaliada",
-          "precoMin": 142,
-          "precoMax": 149,
-          "nota": 4.6,
-          "avaliacoes": 858,
+          "selo": "1,7 litro",
           "pros": [
-            "Disparado a mais avaliada da categoria (858 avaliações)",
             "Marca brasileira consolidada, boa capacidade (1,7L)",
             "Boa opção pra uso geral (chá, água quente do dia a dia)"
           ],
@@ -26,15 +24,12 @@
         },
         {
           "id": "CI-CHALEIRA-02",
+          "nivel": 2,
+          "ordem": 2,
           "nome": "Chaleira Bico de Ganso 1L com Termômetro Integrado",
           "imagem": "/images/produtos/chaleira-bico-ganso-1l-termometro-integrado.png",
           "selo": "Melhor pra café coado",
-          "precoMin": 119,
-          "precoMax": 139,
-          "nota": 4.8,
-          "avaliacoes": 118,
           "pros": [
-            "Nota mais alta da categoria (4,8)",
             "Bico de ganso de verdade, ideal pra V60, Chemex e outros métodos de infusão",
             "Termômetro integrado, ajuda a acertar a temperatura da água"
           ],
@@ -44,17 +39,15 @@
         },
         {
           "id": "CI-CHALEIRA-03",
+          "nivel": 3,
+          "ordem": 4,
+          "top3": 2,
           "nome": "Cocinare FLOW B9 Chaleira Bico de Ganso, Controle ±1°C",
           "imagem": "/images/produtos/cocinare-flow-b9-chaleira-bico-ganso-controle-temperatura.png",
           "selo": "Mais completa",
-          "precoMin": 648,
-          "precoMax": 648,
-          "nota": 4.4,
-          "avaliacoes": 670,
           "pros": [
             "Controle eletrônico de temperatura com precisão de ±1°C",
-            "Mantém aquecido por até 1 hora, útil pra quem prepara mais de uma xícara",
-            "Bom volume de avaliações (670) pra um produto premium"
+            "Mantém aquecido por até 1 hora, útil pra quem prepara mais de uma xícara"
           ],
           "contra": "É de longe a mais cara da lista, quase 5x o preço da opção mais barata. Só compensa se controle de temperatura de precisão for prioridade real no seu método de preparo.",
           "paraQuem": "Pra quem leva o café coado a sério e quer o controle de temperatura mais preciso possível",
@@ -62,13 +55,12 @@
         },
         {
           "id": "CI-CHALEIRA-04",
+          "nivel": 1,
+          "ordem": 1,
+          "top3": 3,
           "nome": "Chaleira Elétrica Bule Jarra Inox, 1,8L",
           "imagem": "/images/produtos/chaleira-eletrica-bule-jarra-inox-1-8l.png",
           "selo": "Mais barata",
-          "precoMin": 49,
-          "precoMax": 61,
-          "nota": 4.3,
-          "avaliacoes": 119,
           "pros": [
             "A mais barata da lista, de longe",
             "Boa capacidade (1,8L)",

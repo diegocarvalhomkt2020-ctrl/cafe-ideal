@@ -42,12 +42,12 @@ const faqSchema = {
 ---
 <Layout
   title="Balança de café: qual escolher"
-  description="Balanças de café pesquisadas na Amazon, com preço, nota e o ponto fraco de cada uma, pra pesar café e água na proporção certa sem chute."
+  description="Balanças de café pesquisadas na Amazon, com o ponto fraco de cada uma, pra pesar café e água na proporção certa sem chute."
   image="/images/produtos/ultrean-balanca-cafe-temporizador.jpg"
 >
   <p><a href="/">← Início</a></p>
   <h1>Balança de café: qual escolher</h1>
-  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon, com preço, nota e avaliações reais.</p>
+  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon. Preço e disponibilidade você confere no anúncio.</p>
 
   <p>
     Medir o café no olho é o motivo mais comum de um café sair forte
@@ -72,7 +72,6 @@ const faqSchema = {
         <thead>
           <tr>
             <th>Produto</th>
-            <th>Preço</th>
             <th>Selo</th>
             <th></th>
           </tr>
@@ -81,7 +80,6 @@ const faqSchema = {
           {produtos.map((produto) => (
             <tr>
               <td data-label="Produto">{produto.nome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
@@ -96,13 +94,11 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      A Ultrean (~R$123-129) é de longe a mais avaliada da lista, mais de
-      21 mil avaliações, e já traz temporizador. A Biscuitt (~R$90-155) é
-      a mais barata, mas não tem temporizador, só pesa. A CADINA
-      (~R$137-160) tem a nota mais alta, porém com só 36 avaliações e
-      capacidade menor (2 kg contra 3 kg das outras duas). A HARIO
-      (~R$371-469) só compensa a diferença de mais de 3x no preço se
-      marca de referência em café especial for prioridade real.
+      A Ultrean já traz temporizador. A Biscuitt é a mais simples, não tem
+      temporizador, só pesa. A CADINA liga sozinha ao receber peso, porém
+      tem capacidade menor (2 kg contra 3 kg das outras duas). A HARIO só
+      compensa o investimento bem maior se marca de referência em café
+      especial for prioridade real.
     </p>
   </section>
 
@@ -164,9 +160,8 @@ const faqSchema = {
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
     th:nth-child(1), td:nth-child(1) { width: 40%; }
-    th:nth-child(2), td:nth-child(2) { width: 22%; }
-    th:nth-child(3), td:nth-child(3) { width: 20%; }
-    th:nth-child(4), td:nth-child(4) { width: 18%; }
+    th:nth-child(2), td:nth-child(2) { width: 30%; }
+    th:nth-child(3), td:nth-child(3) { width: 30%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -213,7 +208,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

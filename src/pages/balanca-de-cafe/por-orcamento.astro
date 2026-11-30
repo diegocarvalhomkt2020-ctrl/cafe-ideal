@@ -4,12 +4,11 @@ import ProdutoCard from '../../components/ProdutoCard.astro';
 import dados from '../../data/produtos-balanca.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'balanca-de-cafe');
-const produtos = [...categoria.produtos].sort((a, b) => a.precoMin - b.precoMin);
+const produtos = [...categoria.produtos].sort((a, b) => a.ordem - b.ordem);
 
 const faixas = [
-  { titulo: "Até R$50", min: 0, max: 50 },
-  { titulo: "R$50 a R$200", min: 50, max: 200 },
-  { titulo: "Acima de R$200", min: 200, max: Infinity },
+  { titulo: "Para gastar menos", nivel: 1 },
+  { titulo: "Para investir mais", nivel: 2 },
 ];
 
 const breadcrumbSchema = {
@@ -24,27 +23,25 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Balança de café por orçamento"
-  description="As mesmas balanças de café separadas por faixa de preço, da mais barata à mais premium, e o que muda de verdade entre uma faixa e outra."
+  description="As mesmas balanças de café separadas por quanto você quer gastar, e o que muda de verdade entre um grupo e outro."
   image="/images/produtos/ultrean-balanca-cafe-temporizador.jpg"
 >
   <p><a href="/balanca-de-cafe/">← Balança de café</a></p>
   <h1>Balança de café por orçamento</h1>
-  <p>Os mesmos produtos do guia principal, separados por faixa de preço.</p>
+  <p>Os mesmos produtos do guia principal, separados por quanto você quer gastar.</p>
 
   <section class="raciocinio">
     <h2>O que muda de verdade entre as faixas</h2>
     <p>
-      Até R$50 nenhuma das 4 desta lista entra (a mais barata é a
-      Biscuitt, ~R$90). De R$50 a R$200 estão 3 das 4: a Biscuitt não
-      tem temporizador, a Ultrean é a mais avaliada da lista inteira e a
-      CADINA tem a nota mais alta mas só 36 avaliações. Acima de R$200,
-      só a HARIO, mais de 3x o preço da Biscuitt, e só compensa se marca
-      de referência em café especial for prioridade real.
+      Três das quatro balanças ficam no mesmo grupo de gasto: a Biscuitt não
+      tem temporizador, a Ultrean já vem com ele e a CADINA tem capacidade
+      menor. No grupo pra investir mais fica só a HARIO, que compensa se
+      marca de referência em café especial for prioridade real.
     </p>
   </section>
 
   {faixas.map((faixa) => {
-    const produtosFaixa = produtos.filter((p) => p.precoMin >= faixa.min && p.precoMin < faixa.max);
+    const produtosFaixa = produtos.filter((p) => p.nivel === faixa.nivel);
     return produtosFaixa.length > 0 && (
       <section class="faixa">
         <h2>{faixa.titulo}</h2>

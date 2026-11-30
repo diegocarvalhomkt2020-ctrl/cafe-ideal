@@ -26,7 +26,7 @@ const faq = [
   },
   {
     pergunta: "Vale a pena pagar mais caro numa marca conhecida?",
-    resposta: "Só se durabilidade a longo prazo pesar mais que economia agora. O copo mais barato desta lista (genérico, R$26-47) já tem quase 600 avaliações reais e nota 4,3, mas tem menos histórico de marca que o WOLFF. Pra uso ocasional, o genérico resolve. Pra usar todo dia por anos, marca estabelecida costuma compensar.",
+    resposta: "Só se durabilidade a longo prazo pesar mais que economia agora. O copo genérico desta lista tem menos histórico de marca que o WOLFF. Pra uso ocasional, o genérico resolve. Pra usar todo dia por anos, marca estabelecida costuma compensar.",
   },
 ];
 
@@ -42,19 +42,19 @@ const faqSchema = {
 ---
 <Layout
   title="Copo térmico para café: qual escolher"
-  description="Copos e canecas térmicas pra café pesquisados na Amazon, com preço, nota e o ponto fraco de cada um, pra escolher sem chute."
+  description="Copos e canecas térmicas pra café pesquisados na Amazon, com o ponto fraco de cada um, pra escolher sem chute."
   image="/images/produtos/copo-termico-wolff-600ml-cafe.jpg"
 >
   <p><a href="/">← Início</a></p>
   <h1>Copo térmico para café: qual escolher</h1>
-  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon, com preço, nota e avaliações reais.</p>
+  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon. Preço e disponibilidade você confere no anúncio.</p>
 
   <p>
     Café esfriando antes de terminar é o problema mais comum de quem
-    trabalha ou viaja com a bebida. Um copo térmico de verdade (parede
-    dupla a vácuo) resolve isso, mas nem todo "copo térmico" anunciado
-    realmente tem essa tecnologia. Os produtos abaixo estão em ordem de
-    preço, dos três com parede dupla comprovada.
+    trabalha ou viaja com a bebida. Um copo térmico de verdade (parede dupla
+    a vácuo) resolve isso, mas nem todo "copo térmico" anunciado realmente
+    tem essa tecnologia. Os três produtos abaixo têm parede dupla
+    comprovada.
   </p>
 
   <section class="como-escolhemos">
@@ -73,7 +73,6 @@ const faqSchema = {
         <thead>
           <tr>
             <th>Produto</th>
-            <th>Preço</th>
             <th>Selo</th>
             <th></th>
           </tr>
@@ -82,7 +81,6 @@ const faqSchema = {
           {produtos.map((produto) => (
             <tr>
               <td data-label="Produto">{produto.nome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
@@ -97,14 +95,12 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      O copo genérico de R$26-47 e o WOLFF de R$49-64 têm a mesma tecnologia
-      (parede dupla, tampa anti-vazamento): a diferença de preço é
-      sobretudo confiança de marca e histórico de avaliações (588 contra
-      quase 1.800). Se você só quer testar se copo térmico faz diferença no
-      seu dia, o genérico já resolve. A xícara de 160ml não compete com os
-      outros dois: é pra outro uso (mesa, expresso em casa), não pra levar
-      na rua, então não faz sentido comparar preço entre ela e os copos
-      grandes.
+      O copo genérico e o WOLFF têm a mesma tecnologia (parede dupla, tampa
+      anti-vazamento): a diferença é sobretudo confiança de marca. Se você
+      só quer testar se copo térmico faz diferença no seu dia, o genérico já
+      resolve. A xícara de 160ml não compete com os outros dois: é pra outro
+      uso (mesa, expresso em casa), não pra levar na rua, então não faz
+      sentido comparar com os copos grandes.
     </p>
   </section>
 
@@ -164,9 +160,8 @@ const faqSchema = {
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
     th:nth-child(1), td:nth-child(1) { width: 40%; }
-    th:nth-child(2), td:nth-child(2) { width: 22%; }
-    th:nth-child(3), td:nth-child(3) { width: 20%; }
-    th:nth-child(4), td:nth-child(4) { width: 18%; }
+    th:nth-child(2), td:nth-child(2) { width: 30%; }
+    th:nth-child(3), td:nth-child(3) { width: 30%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -213,7 +208,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

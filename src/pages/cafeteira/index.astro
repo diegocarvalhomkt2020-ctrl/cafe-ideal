@@ -22,11 +22,11 @@ const faq = [
   },
   {
     pergunta: "Jarra de vidro ou inox, qual dura mais?",
-    resposta: "Inox, sem dúvida. É o motivo do modelo Oster OCAF650 (jarra inox) ter tanta avaliação positiva mesmo com o problema de vazamento ao servir. Jarra de vidro (como a do Electrolux ECM10) tem vários relatos reais de rachar ou quebrar com pouco uso.",
+    resposta: "Inox, sem dúvida. É o ponto forte do modelo Oster OCAF650 (jarra inox), apesar do problema de vazamento ao servir. Jarra de vidro (como a do Electrolux ECM10) pede mais cuidado, porque pode rachar ou quebrar.",
   },
   {
     pergunta: "Vale a pena pagar mais caro numa cafeteira?",
-    resposta: "Só se o recurso extra (timer, painel digital, cápsula) resolver um problema real seu. A cafeteira mais barata da lista (Electrolux ECM10, ~R$110) tem nota tão boa quanto as mais caras. A diferença de preço aqui é sobre recurso, não sobre qualidade do café.",
+    resposta: "Só se o recurso extra (timer, painel digital, cápsula) resolver um problema real seu. A diferença aqui é sobre recurso, não sobre qualidade do café.",
   },
 ];
 
@@ -42,12 +42,12 @@ const faqSchema = {
 ---
 <Layout
   title="Cafeteira elétrica: qual escolher"
-  description="Cafeteiras elétricas pesquisadas e comparadas, da mais barata à mais completa, com preço, nota e o ponto fraco de cada uma."
+  description="Cafeteiras elétricas pesquisadas e comparadas, da mais simples à mais completa, com o ponto fraco de cada uma."
   image="/images/produtos/electrolux-ecm10-cafeteira-filtro.png"
 >
   <p><a href="/">← Início</a></p>
   <h1>Cafeteira elétrica: qual escolher</h1>
-  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon (lista de mais vendidos), com preço, nota e avaliações reais. Fotos ainda em produção.</p>
+  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon. Preço e disponibilidade você confere no anúncio. Fotos ainda em produção.</p>
 
   <p>
     Cafeteira ruim não é sobre não fazer café, é sobre jarra que racha,
@@ -60,9 +60,8 @@ const faqSchema = {
     <h2>Como escolhemos</h2>
     <p>
       Nenhuma cafeteira entra nessa lista sem um ponto fraco declarado
-      (bloco "Vale saber" em cada card), pesquisado em avaliação de
-      comprador ou reclamação registrada, nunca inventado. Preço sempre em
-      faixa, nunca fixo.
+      (bloco "Vale saber" em cada card), nunca inventado. Não mostramos
+      preço aqui: ele muda toda hora, e o valor certo é o do anúncio.
     </p>
   </section>
 
@@ -73,7 +72,6 @@ const faqSchema = {
         <thead>
           <tr>
             <th scope="col">Produto</th>
-            <th scope="col">Preço</th>
             <th scope="col">Selo</th>
             <th scope="col"><span class="sr-only">Ação</span></th>
           </tr>
@@ -82,7 +80,6 @@ const faqSchema = {
           {produtos.map((produto) => (
             <tr>
               <td data-label="Produto">{produto.nome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
@@ -97,12 +94,12 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      A diferença de preço entre a mais barata (Electrolux ECM10, ~R$110) e
-      a mais cara (Nespresso Essenza Mini, ~R$540) não é sobre qualidade do
-      café, as duas têm nota alta. É sobre recurso: mais capacidade, timer,
-      cápsula em vez de pó. Se você só quer café bom todo dia sem frescura,
-      a mais barata resolve. Só vale pagar mais se o recurso específico
-      (timer, cápsula, capacidade) resolver um problema real seu.
+      A diferença entre a Electrolux ECM10 e a Nespresso Essenza Mini não é
+      sobre uma fazer café bom e a outra não. É sobre recurso: mais
+      capacidade, timer, cápsula em vez de pó. Se você só quer café bom todo
+      dia sem frescura, a mais simples resolve. Só vale investir mais se o
+      recurso específico (timer, cápsula, capacidade) resolver um problema
+      real seu.
     </p>
   </section>
 
@@ -164,9 +161,8 @@ const faqSchema = {
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
     th:nth-child(1), td:nth-child(1) { width: 40%; }
-    th:nth-child(2), td:nth-child(2) { width: 22%; }
-    th:nth-child(3), td:nth-child(3) { width: 20%; }
-    th:nth-child(4), td:nth-child(4) { width: 18%; }
+    th:nth-child(2), td:nth-child(2) { width: 30%; }
+    th:nth-child(3), td:nth-child(3) { width: 30%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -213,7 +209,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

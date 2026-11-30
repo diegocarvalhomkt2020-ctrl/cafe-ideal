@@ -4,12 +4,12 @@ import ProdutoCard from '../../components/ProdutoCard.astro';
 import dados from '../../data/produtos.json';
 
 const categoria = dados.categorias.find((c) => c.id === 'cafeteira');
-const produtos = [...categoria.produtos].sort((a, b) => a.precoMin - b.precoMin);
+const produtos = [...categoria.produtos].sort((a, b) => a.ordem - b.ordem);
 
 const faixas = [
-  { titulo: "Até R$150", min: 0, max: 150 },
-  { titulo: "R$150 a R$300", min: 150, max: 300 },
-  { titulo: "Acima de R$300", min: 300, max: Infinity },
+  { titulo: "Para gastar menos", nivel: 1 },
+  { titulo: "Meio-termo", nivel: 2 },
+  { titulo: "Para investir mais", nivel: 3 },
 ];
 
 const breadcrumbSchema = {
@@ -24,31 +24,29 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Cafeteira por orçamento"
-  description="As mesmas cafeteiras elétricas separadas por faixa de preço, do mais barato ao mais caro, e o que muda de verdade entre uma faixa e outra."
+  description="As mesmas cafeteiras elétricas separadas por quanto você quer gastar, e o que muda de verdade entre um grupo e outro."
 >
   <p><a href="/cafeteira/">← Cafeteira elétrica</a></p>
   <h1>Cafeteira por orçamento</h1>
-  <p>Os mesmos produtos do guia principal, separados por faixa de preço.</p>
+  <p>Os mesmos produtos do guia principal, separados por quanto você quer gastar.</p>
 
   <section class="raciocinio">
     <h2>O que muda de verdade entre as faixas</h2>
     <p>
-      Até R$150 a mais barata da lista tem um problema recorrente: a jarra
-      de vidro racha ou quebra com poucos usos, inclusive relato de rachar
-      na primeira semana. Na faixa de R$150 a R$300 tem cafeteira com
-      timer (mas com relatos de parar de esquentar depois de meses) e a
-      mais avaliada de todas, a Oster, cuja própria marca reconhece no
-      manual que a jarra vaza se você servir rápido ou ela estiver mais da
-      metade cheia. Acima de R$300 são as máquinas de cápsula, e aqui a
-      troca é outra: a multibebida vaza água pelo reservatório de cápsulas
-      e não tem botão simples de ligar, e até a compacta Nespresso tem
-      compartimento de descarte pequeno, cabem só 4 a 5 cápsulas antes de
-      esvaziar.
+      No grupo pra gastar menos, o ponto de atenção é a jarra de vidro, que
+      pode rachar ou quebrar com pouco uso. No meio-termo tem cafeteira com
+      timer (que pode parar de esquentar depois de meses) e a Oster, cuja
+      própria marca reconhece no manual que a jarra vaza se você servir
+      rápido ou ela estiver mais da metade cheia. No grupo pra investir mais
+      são as máquinas de cápsula, e aqui a troca é outra: a multibebida pode
+      vazar água pelo reservatório de cápsulas e não tem botão simples de
+      ligar, e até a compacta Nespresso tem compartimento de descarte
+      pequeno, cabem só 4 a 5 cápsulas antes de esvaziar.
     </p>
   </section>
 
   {faixas.map((faixa) => {
-    const produtosFaixa = produtos.filter((p) => p.precoMin >= faixa.min && p.precoMin < faixa.max);
+    const produtosFaixa = produtos.filter((p) => p.nivel === faixa.nivel);
     return produtosFaixa.length > 0 && (
       <section class="faixa">
         <h2>{faixa.titulo}</h2>
