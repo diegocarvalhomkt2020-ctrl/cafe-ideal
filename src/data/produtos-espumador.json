@@ -4,7 +4,7 @@
     {
       "id": "espumador-leite",
       "nome": "Espumador de leite",
-      "descricao": "Espumador errado é espuma que desmancha rápido ou aparelho que só bate, sem esquentar o leite de verdade. Aqui comparamos modelo de bancada (aquece e espuma) e modelo portátil (só espuma, bem mais barato).",
+      "descricao": "Espumador errado é espuma que desmancha rápido ou aparelho que só bate, sem esquentar o leite de verdade. Aqui comparamos modelo de bancada (aquece e espuma) e modelo portátil (só espuma).",
       "produtos": [
         {
           "id": "CI-ESPUMADOR-01",
@@ -49,7 +49,7 @@
             "Boa opção pra quem não faz questão de marca famosa"
           ],
           "contra": "Desliga ao chegar a 64 °C, então não serve pra quem quer leite fervendo, e o modelo do link é 127 V.",
-          "paraQuem": "Pra quem quer um modelo de bancada e não se importa em investir um pouco mais",
+          "paraQuem": "Pra quem quer um modelo de bancada",
           "linkAmazon": "https://www.amazon.com.br/dp/B09H3T5XSK?tag=dicasinteli05-20"
         },
         {
@@ -59,14 +59,13 @@
           "top3": 3,
           "nome": "Mini Mixer Elétrico Recarregável USB, 3 Velocidades",
           "imagem": "/images/produtos/mini-mixer-eletrico-recarregavel-usb-3velocidades.png",
-          "selo": "Mais barato",
+          "selo": "Portátil",
           "pros": [
-            "De longe o mais barato da categoria (mais de 10x menos que os de bancada)",
             "Portátil, recarregável por USB",
             "Serve também pra outras bebidas (matcha, shakes, ovos)"
           ],
           "contra": "Só bate/espuma, não aquece o leite como os modelos de bancada. Pra espuma quente, precisa esquentar o leite separado antes.",
-          "paraQuem": "Pra quem quer gastar pouco e não se importa em aquecer o leite à parte",
+          "paraQuem": "Pra quem não se importa em aquecer o leite à parte",
           "linkAmazon": "https://www.amazon.com.br/dp/B0GS7G3P8K?tag=dicasinteli05-20"
         }
       ]

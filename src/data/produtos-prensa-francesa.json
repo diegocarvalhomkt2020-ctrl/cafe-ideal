@@ -15,11 +15,10 @@
           "imagem": "/images/produtos/mimo-style-prensa-francesa-350ml.png",
           "selo": "350 ml",
           "pros": [
-            "Preço muito baixo, suporta temperatura de -20°C a 180°C segundo o fabricante",
-            "Boa opção pra quem quer testar prensa francesa sem gastar muito"
+            "Suporta temperatura de -20°C a 180°C segundo o fabricante"
           ],
           "contra": "O vidro de marca popular costuma ser menos resistente a choque térmico que o de marca premium.",
-          "paraQuem": "Pra quem quer testar o método sem investir muito de cara",
+          "paraQuem": "Pra quem quer testar o método com um modelo simples",
           "linkAmazon": "https://www.amazon.com.br/dp/B07TBHLGQT?tag=dicasinteli05-20"
         },
         {
@@ -29,14 +28,14 @@
           "top3": 2,
           "nome": "Mimo Style Cafeteira Prensa Francesa, 600ml",
           "imagem": "/images/produtos/mimo-style-prensa-francesa-600ml.png",
-          "selo": "Maior capacidade barata",
+          "selo": "Maior capacidade",
           "pros": [
             "Mesma marca popular da versão de 350ml",
             "Capacidade maior (600ml), rende mais café por preparo",
             "Boa opção pra quem prepara café pra mais de uma pessoa"
           ],
           "contra": "Mesmo trade-off da versão menor: vidro menos resistente a choque térmico que o das opções premium.",
-          "paraQuem": "Pra quem quer preparar mais café de uma vez sem gastar muito",
+          "paraQuem": "Pra quem quer preparar mais café de uma vez",
           "linkAmazon": "https://www.amazon.com.br/dp/B07WXJ8GQP?tag=dicasinteli05-20"
         },
         {
@@ -45,13 +44,12 @@
           "ordem": 3,
           "nome": "Cafeteira French Press Smart, 350ml, Bialetti",
           "imagem": "/images/produtos/bialetti-french-press-smart-350ml.png",
-          "selo": "Meio-termo",
+          "selo": "Marca italiana",
           "pros": [
-            "Marca italiana de referência em cafeteiras",
-            "Preço bem menor que a linha Preziosa da mesma marca"
+            "Marca italiana de referência em cafeteiras"
           ],
-          "contra": "É um investimento bem maior que o da Mimo Style: confira se o acabamento compensa pra você.",
-          "paraQuem": "Pra quem quer marca de confiança sem pagar o preço da linha mais premium",
+          "contra": "São 350 ml, cerca de 2 xícaras: é pouco pra servir várias pessoas.",
+          "paraQuem": "Pra quem quer marca de confiança no tamanho de 350 ml",
           "linkAmazon": "https://www.amazon.com.br/dp/B07VDL3M9Z?tag=dicasinteli05-20"
         },
         {
@@ -61,13 +59,13 @@
           "top3": 3,
           "nome": "Cafeteira French Press Preziosa, 350ml, Bialetti",
           "imagem": "/images/produtos/bialetti-french-press-preziosa-350ml.png",
-          "selo": "Mais premium",
+          "selo": "Linha Preziosa",
           "pros": [
             "Linha mais completa da Bialetti",
             "Marca de referência internacional em cafeteiras"
           ],
-          "contra": "É a mais cara da lista, mais de 10x o preço da Mimo Style. Só compensa se durabilidade e marca de referência forem prioridade real.",
-          "paraQuem": "Pra quem quer o melhor da categoria e não se importa em pagar o preço premium",
+          "contra": "São 350 ml, cerca de 2 xícaras. Só compensa se durabilidade e marca de referência forem prioridade real.",
+          "paraQuem": "Pra quem prioriza marca de referência",
           "linkAmazon": "https://www.amazon.com.br/dp/B008ESHNMI?tag=dicasinteli05-20"
         }
       ]

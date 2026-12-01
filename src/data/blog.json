@@ -213,24 +213,21 @@
         }
       ],
       "produtoDestaque": {
-        "nome": "CADINA Balança de Café Barista Profissional com Temporizador",
-        "selo": "Compacta",
-        "precoMin": 160,
-        "precoMax": 160,
-        "nota": 5,
-        "avaliacoes": 33,
+        "nome": "Doaf Balança de Café com Timer, até 3kg",
+        "selo": "Visor iluminado",
         "pros": [
-          "Precisão de 0,1g com temporizador automático (começa a contar quando detecta o líquido)",
-          "Liga e zera sozinha ao colocar peso acima de 100g, sem precisar apertar botão toda vez"
+          "Precisão de 0,1 g e capacidade de até 3 kg, segundo o anúncio",
+          "Timer integrado e medição em gramas, onças e mililitros",
+          "Plataforma antiderrapante, 13 x 19,3 cm, com visor iluminado"
         ],
-        "contra": "É de uma categoria mais nova e específica que a balança de cozinha multiuso. Também é maior que balança comum de bolso, pensada pra ficar fixa na bancada.",
-        "paraQuem": "Pra quem prepara café coado, prensa francesa ou V60 com frequência e quer consistência real",
-        "linkAmazon": "https://www.amazon.com.br/dp/B0FYCKC7V3?tag=dicasinteli05-20"
+        "contra": "A ficha do anúncio é curta: não informa o tipo de pilha ou bateria nem a garantia. Confira antes de comprar.",
+        "paraQuem": "Pra quem quer timer e visor iluminado sem muitos recursos",
+        "linkAmazon": "https://www.amazon.com.br/dp/B09RKQB9G8?tag=dicasinteli05-20"
       },
       "faq": [
         {
           "pergunta": "Balança de cozinha comum serve, ou precisa ser balança de café?",
-          "resposta": "Uma balança de cozinha comum com precisão de 1g já ajuda bastante e resolve o principal problema (colher imprecisa). A diferença da balança específica de café é conveniência: timer automático, detecção de líquido, zerar sozinha. Não é obrigatório, mas facilita bastante no dia a dia."
+          "resposta": "Uma balança de cozinha comum com precisão de 1g já ajuda bastante e resolve o principal problema (colher imprecisa). A diferença da balança específica de café é a conveniência de ter o cronômetro junto do peso, e alguns modelos ainda iniciam a contagem sozinhos. Não é obrigatório, mas facilita bastante no dia a dia."
         },
         {
           "pergunta": "Preciso pesar a água também, ou só o pó?",

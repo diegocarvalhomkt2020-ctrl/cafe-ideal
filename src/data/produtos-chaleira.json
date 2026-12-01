@@ -34,7 +34,7 @@
             "Termômetro integrado, ajuda a acertar a temperatura da água"
           ],
           "contra": "O termômetro é visual/analógico, não é controle eletrônico automático. Você monitora e desliga na hora certa manualmente, diferente de modelos com controle digital.",
-          "paraQuem": "Pra quem já faz café coado com método e quer controle de temperatura sem pagar o preço de um modelo com controle automático",
+          "paraQuem": "Pra quem já faz café coado com método e quer acompanhar a temperatura, sem controle digital",
           "linkAmazon": "https://www.amazon.com.br/dp/B0FGD665MT?tag=dicasinteli05-20"
         },
         {
@@ -49,7 +49,7 @@
             "Controle eletrônico de temperatura com precisão de ±1°C",
             "Mantém aquecido por até 1 hora, útil pra quem prepara mais de uma xícara"
           ],
-          "contra": "É de longe a mais cara da lista, quase 5x o preço da opção mais barata. Só compensa se controle de temperatura de precisão for prioridade real no seu método de preparo.",
+          "contra": "Os recursos extras só fazem diferença se o controle preciso de temperatura for prioridade real no seu método de preparo.",
           "paraQuem": "Pra quem leva o café coado a sério e quer o controle de temperatura mais preciso possível",
           "linkAmazon": "https://www.amazon.com.br/dp/B0DWXPQHZP?tag=dicasinteli05-20"
         },
@@ -60,14 +60,13 @@
           "top3": 3,
           "nome": "Chaleira Elétrica Bule Jarra Inox, 1,8L",
           "imagem": "/images/produtos/chaleira-eletrica-bule-jarra-inox-1-8l.png",
-          "selo": "Mais barata",
+          "selo": "1,8 litro",
           "pros": [
-            "A mais barata da lista, de longe",
             "Boa capacidade (1,8L)",
             "Resolve bem pra quem só quer ferver água rápido"
           ],
           "contra": "Sem bico de ganso e sem termômetro, não serve pra quem quer técnica de café coado, só pra esquentar água em geral.",
-          "paraQuem": "Pra quem quer gastar pouco e não faz café coado com técnica de despejo controlado",
+          "paraQuem": "Pra quem não faz café coado com técnica de despejo controlado e só quer ferver água",
           "linkAmazon": "https://www.amazon.com.br/dp/B0CYQW8QH2?tag=dicasinteli05-20"
         }
       ]

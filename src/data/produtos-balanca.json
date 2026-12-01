@@ -13,7 +13,7 @@
           "top3": 3,
           "nome": "Biscuitt Balança Digital Barista Collection, até 3kg",
           "imagem": "/images/produtos/biscuitt-balanca-cafe-3kg.jpg",
-          "selo": "Mais barata",
+          "selo": "4 unidades de medida",
           "pros": [
             "Capacidade de até 3 kg, precisão de 0,1 g",
             "Mede em gramas, onças, libras e mililitros",
@@ -43,17 +43,17 @@
           "id": "CI-BALANCA-03",
           "nivel": 1,
           "ordem": 3,
-          "nome": "CADINA Balança de Café Barista com Temporizador",
-          "imagem": "/images/produtos/cadina-balanca-cafe-barista.jpg",
-          "selo": "Compacta",
+          "nome": "Doaf Balança de Café com Timer, até 3kg",
+          "imagem": "/images/produtos/balanca-cafe-timer-doaf.png",
+          "selo": "Visor iluminado",
           "pros": [
-            "Sensor de pressão liga a balança sozinha ao pôr o objeto em cima",
-            "Temporizador manual e automático, precisão de 0,1 g",
-            "Compacta: 14 x 12 x 2 cm, 317 g"
+            "Precisão de 0,1 g e capacidade de até 3 kg, segundo o anúncio",
+            "Timer integrado e medição em gramas, onças e mililitros",
+            "Plataforma antiderrapante, 13 x 19,3 cm, com visor iluminado"
           ],
-          "contra": "Capacidade máxima menor que a da Biscuitt e a da Ultrean (até 2.000 g, contra 3.000 g), e vale conferir a garantia.",
-          "paraQuem": "Pra quem prepara pouco café de cada vez e quer o modelo mais compacto",
-          "linkAmazon": "https://www.amazon.com.br/dp/B0FYCKC7V3?tag=dicasinteli05-20"
+          "contra": "A ficha do anúncio é curta: não informa o tipo de pilha ou bateria nem a garantia. Confira antes de comprar.",
+          "paraQuem": "Pra quem quer timer e visor iluminado sem muitos recursos",
+          "linkAmazon": "https://www.amazon.com.br/dp/B09RKQB9G8?tag=dicasinteli05-20"
         },
         {
           "id": "CI-BALANCA-04",

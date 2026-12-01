@@ -5,7 +5,7 @@
       "id": "cafeteira",
       "nome": "Cafeteira elétrica",
       "tempoEstimado": "15 a 25 min",
-      "descricao": "Cafeteira errada é café ruim todo dia, ou uma jarra que racha em duas semanas. Do mais barato ao mais completo, com o ponto fraco de cada uma.",
+      "descricao": "Cafeteira errada é café ruim todo dia, ou uma jarra que racha em duas semanas. Do mais simples ao mais completo, com o ponto fraco de cada uma.",
       "produtos": [
         {
           "id": "CAFE-CAFET-01",
@@ -14,13 +14,13 @@
           "top3": 2,
           "nome": "Cafeteira Elétrica Electrolux 15 Xícaras Efficient (ECM10)",
           "imagem": "/images/produtos/electrolux-ecm10-cafeteira-filtro.png",
-          "selo": "Mais barata",
+          "selo": "15 xícaras",
           "pros": [
-            "Preço bem baixo pra uma cafeteira de marca conhecida",
-            "Base aquecedora mantém o café quente depois de pronto"
+            "Base aquecedora mantém o café quente depois de pronto",
+            "Marca conhecida, com jarra pra até 15 xícaras"
           ],
           "contra": "A jarra de vidro pode rachar ou quebrar com pouco uso. Confira também se o sistema corta-pingos funciona bem.",
-          "paraQuem": "Pra quem quer o menor investimento pra começar, tratando a jarra de vidro com cuidado extra",
+          "paraQuem": "Pra quem quer uma cafeteira de filtro simples, tratando a jarra de vidro com cuidado extra",
           "linkAmazon": "https://www.amazon.com.br/dp/B09CC72K1X?tag=dicasinteli05-20"
         },
         {
@@ -149,10 +149,10 @@
           "top3": 3,
           "nome": "Philco Moedor de Café Perfect Coffee",
           "imagem": "/images/produtos/philco-perfect-coffee-moedor-cafe.png",
-          "selo": "Melhor custo-benefício",
+          "selo": "Marca nacional",
           "pros": [
             "Moagem homogênea e rápida",
-            "Preço equilibrado pra quem quer marca nacional confiável"
+            "Marca nacional conhecida"
           ],
           "contra": "Não tem ajuste de moagem (é moedor de lâmina simples, não de rebarba) e a limpeza incomoda: a base não desconecta do motor, só dá pra passar pano. Também faz barulho na hora de moer.",
           "paraQuem": "Pra quem quer um moedor simples e durável, sem precisar de ajuste fino de moagem",
@@ -164,13 +164,13 @@
           "ordem": 1,
           "nome": "Moedor de Café Elétrico Inox 200W (compacto)",
           "imagem": "/images/produtos/moedor-cafe-compacto-inox-200w.png",
-          "selo": "Mais barato",
+          "selo": "200 W",
           "pros": [
-            "Rápido pra moer, aprovado por quem só queria testar sem gastar muito",
+            "Rápido pra moer",
             "Potência declarada de 200W, suficiente pra uso ocasional"
           ],
           "contra": "Atenção à segurança: acompanhe o primeiro uso e desligue se esquentar demais ou soltar fumaça. Também pode chegar menor do que a foto do anúncio sugere.",
-          "paraQuem": "Pra quem quer testar gastando pouco, usando com moderação e sem forçar moagem contínua",
+          "paraQuem": "Pra quem quer testar, usando com moderação e sem forçar moagem contínua",
           "linkAmazon": "https://www.amazon.com.br/dp/B0H7NP789X?tag=dicasinteli05-20"
         }
       ]
