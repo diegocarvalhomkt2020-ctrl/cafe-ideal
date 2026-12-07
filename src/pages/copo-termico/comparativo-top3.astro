@@ -16,16 +16,17 @@ const breadcrumbSchema = {
 };
 ---
 <Layout
-  title="Comparativo Top 3: copo térmico"
-  description="Três copos térmicos lado a lado: maior ponto forte e o que vale saber antes de comprar."
+  title="Copo térmico para café: comparativo dos 3"
+  description="WOLFF 600 ml, copo anti-vazamento 500 ml e xícara espresso 160 ml lado a lado: para quem é cada um e o que vale saber antes de comprar."
 >
   <p><a href="/copo-termico/">← Copo térmico</a></p>
-  <h1>Comparativo Top 3: copo térmico</h1>
-  <p class="atualizado">Atualizado em setembro de 2026</p>
+  <h1>Copo térmico para café: comparativo dos 3 modelos</h1>
+  <p class="atualizado">Atualizado em dezembro de 2026</p>
 
   <p>
-    Três copos entre os que pesquisamos, lado a lado: maior ponto forte e o
-    que vale saber antes de comprar.
+    <strong>Resposta curta:</strong> para levar o café na rua ou no carro, o
+    WOLFF 600 ml ou o copo de 500 ml; para tomar expresso em
+    casa, a xícara de 160 ml. Abaixo, o ponto forte e o ponto fraco de cada um.
   </p>
 
   <div class="tabela-wrap">
@@ -40,6 +41,10 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td><strong>{p.nome}</strong></td>)}
+        </tr>
+        <tr>
+          <th scope="row">Para quem</th>
+          {top3.map((p) => <td>{p.paraQuem}</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -65,9 +70,9 @@ const breadcrumbSchema = {
     <h2>Qual dos 3 vence pra qual perfil</h2>
     <p>
       No WOLFF, a diferença pro mais simples é sobretudo confiança de marca,
-      não recurso extra. O copo genérico é o mais simples, mas sem marca
-      conhecida por trás, com menos histórico de acabamento e durabilidade a
-      longo prazo. Já a xícara espresso é de 160ml, xícara de mesa, não copo
+      não recurso extra. O copo genérico é o mais simples e não traz marca
+      conhecida por trás, então você tem menos referência de durabilidade.
+      Já a xícara espresso é de 160ml, xícara de mesa, não copo
       de viagem pra quem quer levar café grande pra rua.
     </p>
   </section>
