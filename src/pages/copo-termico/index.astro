@@ -41,13 +41,19 @@ const faqSchema = {
 };
 ---
 <Layout
-  title="Copo térmico para café: qual escolher"
-  description="Copos e canecas térmicas pra café pesquisados na Amazon, com o ponto fraco de cada um, pra escolher sem chute."
+  title="Melhor copo térmico para café: 3 opções"
+  description="Copo de 600 ml ou xícara de expresso de 160 ml? 3 opções de copo térmico para café pesquisadas na Amazon, com o ponto fraco de cada uma."
   image="/images/produtos/copo-termico-wolff-600ml-cafe.jpg"
 >
   <p><a href="/">← Início</a></p>
-  <h1>Copo térmico para café: qual escolher</h1>
+  <h1>Melhor copo térmico para café: qual escolher</h1>
   <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon. Preço e disponibilidade você confere no anúncio.</p>
+
+  <p>
+    <strong>Resposta curta:</strong> para levar o café na rua ou no carro, o
+    copo de 500 a 600 ml com tampa; para tomar expresso em
+    casa, a xícara de 160 ml.
+  </p>
 
   <p>
     Café esfriando antes de terminar é o problema mais comum de quem
@@ -73,15 +79,15 @@ const faqSchema = {
         <thead>
           <tr>
             <th>Produto</th>
-            <th>Selo</th>
+            <th>Para quem</th>
             <th></th>
           </tr>
         </thead>
         <tbody>
           {produtos.map((produto) => (
             <tr>
-              <td data-label="Produto">{produto.nome}</td>
-              <td data-label="Selo">{produto.selo || "—"}</td>
+              <td data-label="Produto">{produto.nome}{produto.selo && <span class="selo-tabela">{produto.selo}</span>}</td>
+              <td data-label="Para quem">{produto.paraQuem}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
               </td>
@@ -159,9 +165,10 @@ const faqSchema = {
       overflow-wrap: break-word;
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
-    th:nth-child(1), td:nth-child(1) { width: 40%; }
-    th:nth-child(2), td:nth-child(2) { width: 30%; }
-    th:nth-child(3), td:nth-child(3) { width: 30%; }
+    th:nth-child(1), td:nth-child(1) { width: 36%; }
+    th:nth-child(2), td:nth-child(2) { width: 42%; }
+    th:nth-child(3), td:nth-child(3) { width: 22%; }
+    .selo-tabela { display: block; margin-top: 0.2rem; font-size: 0.75rem; color: var(--cor-texto-suave); }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
